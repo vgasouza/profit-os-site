@@ -1,0 +1,10 @@
+# ProfitOS
+
+> ProfitOS is a Profit Intelligence & Revenue Execution Platform for Real Estate.
+
+## Primary pages
+- https://profitos.ai/
+- https://profitos.ai/product/
+- https://profitos.ai/agent-demo/
+- https://profitos.ai/insights/
+- https://profitos.ai/diagnostico/
